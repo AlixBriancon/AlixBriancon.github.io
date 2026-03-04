@@ -1,0 +1,81 @@
+body {
+    text-align: center;
+    font-family: "sans-serif";
+    margin: 0;
+
+}
+
+#home {
+    background-image: url("New York.jpg.webp");
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+}
+
+#home h1 {
+    text-shadow: 2px 2px rgba(0, 0, 0, .5);
+    margin-top: 0px;
+}
+
+#essay {
+    text-indent: 20px;
+    background-color: lightblue;
+    text-align: left;
+}
+
+#essay h1 {
+    background-color: lightblue;
+}
+
+#Pictures h1 {
+    text-align: center;
+}
+
+#Pictures {
+    background-color: lightblue;
+    padding: 20px;
+}
+
+.custom-img {
+    height: 400px;
+    object-fit: cover;
+}
+
+.float-image {
+    float: left;
+    margin: 10px;
+}
+
+
+#more {
+    padding-top: 60px;
+    padding-bottom: 40px;
+    background-color: lightblue;
+}
+
+#more h1 {
+    margin-bottom: 30px;
+    color: #Black;
+}
+
+#more h2 {
+    margin-top: 40px;
+    color: #Black;
+}
+
+#more p {
+    line-height: 1.6;
+    text-align: left;
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+}
+
+#more .list-group-item {
+    background-color: #e6f0ff;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: none;
+    text-align: left;
+}
